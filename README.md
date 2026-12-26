@@ -9,7 +9,7 @@
 ### 🚀 Building clean web apps from Valencia, Spain.
 
 - 🌍 Based in **Valencia, Spain**
-- 💼 Currently working as **Odoo Consultant @ Tic2Web**
+- 💼 Currently working as **Odoo Consultant**
 - 🌱 Exploring **AI automations** to build smarter solutions
 - 🎓 Técnico Superior en **Desarrollo de Aplicaciones Web**
 - ⚡ Always learning something new
